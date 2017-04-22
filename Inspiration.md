@@ -2,4 +2,4 @@
 [Children of morta](http://www.childrenofmorta.com/)  
   
 # Game design
-[Game makers toolkit]( https://www.youtube.com/user/McBacon1337/videos)
+[Game makers toolkit (videos)]( https://www.youtube.com/user/McBacon1337/videos)
