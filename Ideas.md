@@ -1,4 +1,4 @@
-Alla individer i en grupps utför sina aktioner/steg samtidigt och bättre attacker/trollformel tar tid att bygga upp/utföra.  
+Alla individer i en grupp utför sina aktioner/steg samtidigt och bättre attacker/trollformel tar tid att bygga upp/utföra.  
 Detta kan förhindra att man alltid utför sin största attack direkt.    
   
 | Steg | Spelare 1 (10 aktioner) | Spelare 2 (5 aktioner)   | Spelare 3 (7 aktioner) |
