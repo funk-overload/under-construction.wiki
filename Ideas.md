@@ -1,5 +1,5 @@
 Alla individer i en grupp utför sina aktioner/steg samtidigt och bättre attacker/trollformel tar tid att bygga upp/utföra.  
-Detta kan förhindra att man alltid utför sin största attack direkt. 
+Detta kan förhindra att man alltid utför sin största attack direkt.  
 Gör det möjligt med samtidiga attacker (svårare att försvara)     
   
 | Steg | Spelare 1 (10 aktioner) | Spelare 2 (5 aktioner)   | Spelare 3 (7 aktioner) |
